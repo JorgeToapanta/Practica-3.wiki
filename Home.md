@@ -2,7 +2,9 @@
 Script en bash Práctica Unidad 3 
 Jorge Toapanta
 Bryan Guanotuña
-`console.log('¡Hola, mundo!');`
+``
+
+
 
 # Resumen
 Este proyecto tiene como objetivo la documentación, en lo que respecta el uso de comandos en la terminal de Centos stream 9, para generar y configurar un script ejecutable desde bash. Implementando las bases y ciclos dentro de programación para cumplir con los requisitos que se desea pedir en nuestro archivo.
@@ -29,11 +31,11 @@ Existen un sin numero de usos y combinaciones, en el siguiente Script generado s
 En este lo que se busca es generar un script que se ejecute que contenga las siguientes opciones a través de un menú.
 
 1. Listar los usuarios existentes en el sistema.
-
+`
 function listar_usuarios {
     echo "Usuarios en el sistema:"
     cut -d: -f1 /etc/passwd   #(-f1 para especificar cada linea del archico, -d: como delimitador)       
-}
+} `
 
 2. Listar todos los grupos existen en el sistema.
 
