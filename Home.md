@@ -2,6 +2,7 @@
 Script en bash Práctica Unidad 3 
 Jorge Toapanta
 Bryan Guanotuña
+`console.log('¡Hola, mundo!');`
 
 # Resumen
 Este proyecto tiene como objetivo la documentación, en lo que respecta el uso de comandos en la terminal de Centos stream 9, para generar y configurar un script ejecutable desde bash. Implementando las bases y ciclos dentro de programación para cumplir con los requisitos que se desea pedir en nuestro archivo.
@@ -229,7 +230,7 @@ while true; do
 
     #Validar entrada
 
-    if ! [[ $opcion =~ ^[0-9]+$ ]]; then
+    if ! [[$opcion =~ ^[0-9]+$ ]]; then
 echo "Opción inválida. Intente nuevamente."
         continue
     fi
