@@ -32,11 +32,11 @@ En este lo que se busca es generar un script que se ejecute que contenga las sig
 
 1. Listar los usuarios existentes en el sistema.
 
-```
+``
 function listar_usuarios {
     echo "Usuarios en el sistema:"
     cut -d: -f1 /etc/passwd   #(-f1 para especificar cada linea del archico, -d: como delimitador)       
-} ```
+} ``
 
 2. Listar todos los grupos existen en el sistema.
 
