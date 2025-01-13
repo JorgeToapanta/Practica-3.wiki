@@ -39,21 +39,21 @@ function listar_usuarios {
 } ``
 
 2. Listar todos los grupos existen en el sistema.
-
+``
 function listar_grupos {
     echo "Grupos en el sistema:"
     cut -d: -f1 /etc/group
-}
+} ``
 
 3. Listar las terminales disponibles en el sistema.
-
+``
 function listar_terminales {
     echo "Terminales disponibles en el sistema:"
     ls /dev/pts
-}
+}``
 
 4. Elejir un usuario o ingrese el nombre de usuarios y muestre a que grupos pertenece.
-
+``
 function grupos_usuario {
     read -p "Ingrese el nombre del usuario: " usuario
     if id "$usuario" &>/dev/null; then
@@ -62,10 +62,10 @@ function grupos_usuario {
     else
         echo "Error: El usuario $usuario no existe."
     fi
-}
+}``
 
 5. Elijir un grupo o ingrese el nombre de grupo y muestre los usuarios de ese grupo.
-
+``
 function usuarios_grupo {
     read -p "Ingrese el nombre del grupo: " grupo
     if getent group "$grupo" &>/dev/null; then
@@ -74,7 +74,7 @@ function usuarios_grupo {
     else
         echo "Error: El grupo $grupo no existe."
     fi
-}
+}``
 
 6. Para Mostrar todo la informacion disponible respecto a un usuario.
 
@@ -84,7 +84,7 @@ function usuarios_grupo {
 En cada uno de las opciones se debe validar que el usuario o grupo existan, caso contrario mostrar mensaje de error.
 
 #Para que nos de un error en casoi de no validar un nombre usamos la funcion else (fi para terminar el proceso o búsqueda)
-
+``
 function info_usuario {
     read -p "Ingrese el nombre del usuario: " usuario
     if id "$usuario" &>/dev/null; then
@@ -101,7 +101,7 @@ function info_usuario {
     else
         echo "Error: El usuario $usuario no existe."
     fi
-}
+}``
 
 #While como aprendimos es un bucle infinito en eeste caso hasta que se escoja la opción de exit.
 
